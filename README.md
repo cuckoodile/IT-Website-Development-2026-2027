@@ -7,6 +7,7 @@ You can also refer to the demo using the URL [`https://lqh1wsct-5173.asse.devtun
 # *Pages*
 - **Blogs** (landing page)
 - **Blog Detail** (retrieve full blog data)
+- **Blog Update** (blog update form)
 - **Write Blog** (blog form page)
 - **Writers** (list users)
 - **Profile** Detail (retrieve user's profile or the owner profile)
