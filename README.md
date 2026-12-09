@@ -1,6 +1,6 @@
 # ***Blog System API and Custom Component Summative*** (**12/15/26: Monday**)
 
-Create a Blog System that integrates an API from the URl [`https://lqh1wsct-8000.asse.devtunnels.ms/api`](https://lqh1wsct-8000.asse.devtunnels.ms/api). The users can post their own blogs or view other people's blogs, they can also see each other's profile and edit or delete their own blogs.
+Create a Blog System that integrates an API from the URl [`https://lqh1wsct-8000.asse.devtunnels.ms/api`](https://lqh1wsct-8000.asse.devtunnels.ms). The users can post their own blogs or view other people's blogs, they can also see each other's profile and edit or delete their own blogs.
 
 You can also refer to the demo using the URL [`https://lqh1wsct-5173.asse.devtunnels.ms/`](https://lqh1wsct-5173.asse.devtunnels.ms/).
 
